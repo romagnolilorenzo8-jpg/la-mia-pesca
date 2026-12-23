@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>La mia pesca</title>
+<meta name="claude:search" content="Gestionale personale per attrezzatura da pesca. Mostra le canne montate con filo, piombo, terminale, amo ed esca, il contenuto del trolley con le quantità, il diario delle uscite con pesci e foto, e le statistiche. App per telefono con una scena di lago e schede bianche su acqua petrolio. Fishing log, tackle box inventory, diario di pesca.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffcf96" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16323d" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pesca">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header id="top"></header>
+<main id="main"><p class="empty">Apro la tua attrezzatura…</p></main>
+<nav id="tabs" aria-label="Sezioni"></nav>
+<dialog id="detail" aria-label="Dettaglio uscita"></dialog>
+<dialog id="form" aria-label="Modifica"></dialog>
+<dialog id="viewer" aria-label="Foto"></dialog>
+<dialog id="ask" aria-label="Conferma"></dialog>
+<div id="toast" popover="manual" role="status"></div>
+<script src="js/db.js"></script>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
